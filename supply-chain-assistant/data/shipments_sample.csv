@@ -1,0 +1,4 @@
+shipment_id,origin,destination,ship_date,delivery_date,status,delay_days,vendor
+ID123,Bangalore,Delhi,2025-11-01,2025-11-03,delivered,2,Acme Logistics
+ID124,Bangalore,Mumbai,2025-11-02,2025-11-02,delivered,0,BlueLine
+ID125,Chennai,Bangalore,2025-11-05,,in_transit,,SpeedyShip
